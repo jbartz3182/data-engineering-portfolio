@@ -22,7 +22,7 @@ This project demonstrates the use of SQL to identify, investigate, and document 
 <br>
 
 - Source: Sample relational database
-- Tool Used: SQL Server
+- Tool Used: MySQL
 - Dataset Type: Customer, Product, and Order Data
 <br>
 
