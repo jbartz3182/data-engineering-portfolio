@@ -80,5 +80,5 @@ The following columns were reviewed and found to contain no missing values after
 | Duplicate Records Removed | 125 |
 | Negative Quantity Records Removed | 75 |
 | Future-Dated Records Removed | 148 |
-| TotalSale Values Corrected | 198 |
+| Total Sale Values Corrected | 198 |
 | Blank Email Values Documented | 306 |
