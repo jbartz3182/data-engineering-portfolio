@@ -1,13 +1,13 @@
 USE data_quality_lab;
 
 
-## Missing Emails
+-- Missing Emails
 SELECT *
 FROM Customers
 WHERE Email IS NULL;
 
 
-## Duplicate customer names
+-- Duplicate customer names
 SELECT
 	CustomerName,
     COUNT(*) AS RecordCount
@@ -16,19 +16,19 @@ GROUP BY CustomerName
 HAVING COUNT(*) > 1;
 
 
-## Negative prices
+-- Negative prices
 SELECT *
 FROM Products
 WHERE Price < 0;
 
 
-## Negative quantities
+-- Negative quantities
 SELECT *
 FROM OrderItems
 WHERE Quantity < 0;
 
 
-## Orphaned orders
+-- Orphaned orders
 SELECT
     o.OrderID,
     o.CustomerID,
