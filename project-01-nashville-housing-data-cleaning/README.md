@@ -11,7 +11,7 @@ This project demonstrates data cleaning and preparation techniques using the Nas
 <br>
 
 - Source: Nashville Housing Dataset
-- Tool Used: SQL Server
+- Tool Used: MySQL
 - Dataset Type: Real Estate / Property Records
 <br>
 
